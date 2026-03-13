@@ -1,0 +1,24 @@
+# Dependencias
+/vendor/
+
+# Entorno — NUNCA subir al repo
+/.env
+
+# Almacenamiento generado en runtime
+/storage/logs/
+/storage/cache/
+/storage/uploads/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# PHP
+*.log
+*.cache

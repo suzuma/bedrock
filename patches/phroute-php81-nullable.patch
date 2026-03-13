@@ -1,0 +1,19 @@
+--- a/src/Phroute/RouteCollector.php
++++ b/src/Phroute/RouteCollector.php
+@@ -54,7 +54,7 @@ class RouteCollector
+      *
+      * @param RouteParser $routeParser
+      */
+-    public function __construct(RouteParser $routeParser = null)
++    public function __construct(?RouteParser $routeParser = null)
+     {
+         $this->routeParser = $routeParser ?: new RouteParser;
+     }
+@@ -71,7 +71,7 @@ class RouteCollector
+      * @param mixed $handler
+      * @param array $args
+      */
+-    public function route($httpMethod, $route, $handler, $args = null)
++    public function route($httpMethod, $route, $handler, ?array $args = null)
+     {
+         $routeData = $this->routeParser->parse($route);
